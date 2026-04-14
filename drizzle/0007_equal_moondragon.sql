@@ -1,0 +1,1 @@
+ALTER TABLE `cached_product_variants` MODIFY COLUMN `id` bigint NOT NULL;

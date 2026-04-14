@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768799071729,
+      "tag": "0000_crazy_black_cat",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771334966418,
+      "tag": "0001_steady_gauntlet",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1771386328658,
+      "tag": "0002_fancy_shriek",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1771748776988,
+      "tag": "0003_windy_darkstar",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1771833915978,
+      "tag": "0004_natural_terrax",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1772002772379,
+      "tag": "0005_slippery_smasher",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1772068186556,
+      "tag": "0006_rich_kulan_gath",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1773288856778,
+      "tag": "0007_equal_moondragon",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1773367638628,
+      "tag": "0008_noisy_gravity",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1773539205155,
+      "tag": "0009_plain_sir_ram",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1773707774572,
+      "tag": "0010_tiresome_strong_guy",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1775089896536,
+      "tag": "0011_sticky_nighthawk",
+      "breakpoints": true
+    }
+  ]
+}
